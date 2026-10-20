@@ -1,3 +1,4 @@
+# Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work
 """Core simulation engine: time-stepper, RNG, trial runner."""
 from __future__ import annotations
 

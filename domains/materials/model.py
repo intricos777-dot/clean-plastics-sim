@@ -1,3 +1,4 @@
+# Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work
 """Materials domain: clean plastic formulations, thermal, osmotic, durability."""
 from __future__ import annotations
 
